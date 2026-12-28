@@ -370,8 +370,7 @@ If you use this code or build on HANDOFF, please cite:
 @article{yang2026handoff,
   title   = {HANDOFF: Humanoid Agentic Task-Space Whole-Body Control via Distilled Complementary Teachers},
   author  = {Yang, Lizhi and Li, Junheng and Poddar, Nehar and Hou, Yiling and Huh, Gio and Griffin, Robert and Gkioxari, Georgia and Ames, Aaron D.},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
-  year    = {2026},
-  note    = {arXiv ID to be added}
+  journal = {arXiv preprint arXiv:2606.06493},
+  year    = {2026}
 }
 ```
